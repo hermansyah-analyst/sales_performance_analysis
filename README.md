@@ -127,7 +127,8 @@ Import Raw Data → Execute SQL → Automated Update the Google Sheet → Refres
 * **Power BI** — Interactive dashboard development
 * **Looker Studio** — The Other Interactive dashboard used at work
 
-**Key findings**
+
+## Key Findings
 
 - One branch (BR15) contributes 61% of 36,156 active orders; the top 3 branches reach 80%.
 - Orders peaked at 4,168 in April, fell 52% by August, and have been stable at ~2.5K a month since.
