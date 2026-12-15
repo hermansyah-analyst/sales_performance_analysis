@@ -114,7 +114,7 @@ Key improvements:
 
 Final workflow:
 ```
-**Import Raw Data → Execute SQL → Automated Update the Google Sheet → Refresh BI Dashboard**
+Import Raw Data → Execute SQL → Automated Update the Google Sheet → Refresh BI Dashboard
 ```
 
 ## Tools
