@@ -82,7 +82,7 @@ As management needed a faster overview, I built interactive dashboards, first in
 The final dashboard workflow became:
 
 ```
-SQL Processing -> Google Sheets -> Power BI Dashboard 
+SQL Processing -> Google Sheets -> BI Dashboard 
 ```
 
 ### 4. Automating Reporting Process Using Python
@@ -98,15 +98,9 @@ Python was used to:
 * Reduce manual reporting activities
 
 The final workflow became:
-
-Import Raw Data
-↓
-Execute SQL Process
-↓
-Python Automation
-↓
-Refresh Looker Studio Dashboard
-
+```
+Import Raw Data -> Execute SQL Process -> Python Automation to Google Sheet -> Refresh BI Dashboard
+```
 ---
 
 ## Result
