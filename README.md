@@ -4,7 +4,7 @@
 
 
 ## Project Overview
-Project Overview
+
 Sales Performance Analysis is an end-to-end reporting and analytics project developed 
 to help management monitor sales performance across multiple regions.
 The project started from a manual Excel report and was gradually improved 
@@ -16,12 +16,12 @@ into a more structured and automated workflow using SQL, Python, Google Sheets, 
 ## Situation
 
 The company needed a centralized reporting system to combine sales information from multiple regions into one management report.
-At that time, the company had 5 regions, and each region provided its own data. and no standard reporting system existed.
+At that time, the company had 5 regions, and each region provided its own data, and no standard reporting system existed.
 
 I started by building the reporting structure from scratch, deciding what information to show and how to prepare the data based on management needs.
 
 The first version of the report was built using Excel. I cleaned the raw data, created summary tables, and designed a master report 
-containing sales performance, revenue.
+containing sales performance and revenue.
 
 As the business grew, the number of regions increased from 5 to 15 regions, with more than 500 salespeople. The increasing amount of data made 
 the manual Excel process less efficient and created a higher risk of errors.
@@ -59,16 +59,15 @@ I used Excel tools such as:
 
 ### 2. Moving Data Processing to SQL
 
-With no database server available, I built the process locally with MySQL and DBeaver
+With no database server available, I built the process locally with MySQL and DBeaver.
 I created a structured data flow:
-
 ```
 Raw Data -> Cleaning Process -> Reporting Ready Data -> Summary Master
 ```
 By moving the data processing logic into SQL:
 * Data cleaning became more consistent
 * Summary tables could be generated more efficiently
-* Manual copy-paste work was dropped
+* Manual copy-paste work was reduced
 
 The reporting process became faster and more reliable.
 
@@ -80,7 +79,6 @@ I moved the reporting layer to Google Sheets so reports could be accessed and sh
 As management needed a faster overview, I built interactive dashboards, first in Power BI and then in Looker Studio, which was more cost-efficient for sharing.
 
 The final dashboard workflow became:
-
 ```
 SQL Processing -> Google Sheets -> BI Dashboard 
 ```
@@ -127,9 +125,14 @@ Final workflow:
 * **Python** — Reporting automation to Google Sheet
 * **Google Sheets** — Online reporting and data source
 * **Power BI** — Interactive dashboard development
-* **Looker Studio** — The Other Interactive dashboard in work
+* **Looker Studio** — The Other Interactive dashboard used at work
 
+**Key findings**
 
+- One branch (BR15) contributes 61% of 36,156 active orders; the top 3 branches reach 80%.
+- Orders peaked at 4,168 in April, fell 52% by August, and have been stable at ~2.5K a month since.
+- The top supervisor (SPV004) delivers 4,034 orders, 69% above the runner-up.
+- Total revenue is Rp6.98B, about Rp193K per active order. (December is month-to-date.)
 
 
 
