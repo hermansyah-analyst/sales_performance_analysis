@@ -56,6 +56,92 @@ I used Excel tools such as:
 * COUNTIFS
 * VLOOKUP
 
+### 2. Moving Data Processing to SQL
+
+With no database server available, I built the process locally with MySQL and DBeaver
+I created a structured data flow:
+
+Raw Data
+↓
+Cleaning Process
+↓
+Reporting Ready Data
+↓
+Summary Master
+
+By moving the data processing logic into SQL:
+* Data cleaning became more consistent
+* Summary tables could be generated more efficiently
+* Manual copy-paste work was dropped
+
+The reporting process became faster and more reliable.
+
+---
+
+### 3. Developing Online Reporting with Google Sheets and BI Dashboard
+
+I moved the reporting layer to Google Sheets so reports could be accessed and shared without local Excel files. 
+As management needed a faster overview, I built interactive dashboards, first in Power BI and then in Looker Studio, which was more cost-efficient for sharing.
+
+The final dashboard workflow became:
+
+SQL Processing
+↓
+Google Sheets
+↓
+Looker Studio Dashboard
+
+---
+### 4. Automating Reporting Process Using Python
+
+Although the reporting system was already improved, there was still a manual step: transferring processed data from SQL into Google Sheets.
+
+To reduce repetitive work and minimize copy-paste errors, I developed a Python automation process.
+
+Python was used to:
+
+* Process the output from SQL
+* Automatically update Google Sheets
+* Reduce manual reporting activities
+
+The final workflow became:
+
+Import Raw Data
+↓
+Execute SQL Process
+↓
+Python Automation
+↓
+Refresh Looker Studio Dashboard
+
+---
+
+## Result
+
+The reporting process was transformed from a manual reporting workflow into an automated analytics system.
+
+Key improvements:
+
+* Reduced reporting preparation time from approximately **6 hours to less than 30 minutes**.
+* Scaled reporting capability from **5 regions to 15 regions** and supported **500+ salespeople**.
+* Automated data preparation and reporting flow, reducing manual copy-paste processes and potential human errors.
+* Enabled online dashboard access for multiple management levels, from **CEO, VP, Manager, to Supervisor**.
+
+Final workflow:
+
+**Import Raw Data → Execute SQL → Automated Update the Google Sheet → Refresh Dashboard**
+
+
+## Tools
+
+* **Excel** — Initial data cleaning, summary, and reporting
+* **MySQL** — Data cleaning, transformation, and reporting
+* **DBeaver** — Local database and SQL environment
+* **Python** — Reporting automation to Google Sheet
+* **Google Sheets** — Online reporting and data source
+* **Power BI** — Interactive dashboard development
+* **Looker Studio** — The Other Interactive dashboard in work
+
 
 
 
