@@ -113,9 +113,9 @@ Key improvements:
 * Enabled online dashboard access for multiple management levels, from **CEO, VP, Manager, to Supervisor**.
 
 Final workflow:
-
-**Import Raw Data → Execute SQL → Automated Update the Google Sheet → Refresh Dashboard**
-
+```
+**Import Raw Data → Execute SQL → Automated Update the Google Sheet → Refresh BI Dashboard**
+```
 
 ## Tools
 
