@@ -1,6 +1,6 @@
 # SALES PERFORMANCE ANALYSIS
 
-![Sales Dashboard](<img width="1321" height="742" alt="dashboard netcomm" src="https://github.com/user-attachments/assets/e5d9016b-5902-4e5c-9cbc-e2e4fb007ba1" />)
+!<img width="1321" height="742" alt="dashboard netcomm" src="https://github.com/user-attachments/assets/e5d9016b-5902-4e5c-9cbc-e2e4fb007ba1" />
 
 
 ## Project Overview
